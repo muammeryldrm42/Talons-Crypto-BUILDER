@@ -1,0 +1,3 @@
+import Link from 'next/link';
+import { templates } from '@/lib/data';
+export default function Components(){return <main className="container section"><div className="heading left"><span>Components</span><h1>Solana UI building blocks.</h1><p>Copy the ideas, expand the classes, and send any item directly into the Builder.</p></div><div className="grid3">{templates.map(t=><article key={t.key} className="panel example tall"><div className="top"><span>{t.category}</span><strong>{t.label}</strong></div><p>{t.description}</p><Link href={`/builder?template=${t.key}`} className="ghost-link">Open in Builder →</Link></article>)}</div></main>}
